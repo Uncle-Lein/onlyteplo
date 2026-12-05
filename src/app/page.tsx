@@ -104,7 +104,7 @@ export default function LandingPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
             <a
-              href="https://t.me/Arsenii3370"
+              href="https://t.me/A0"
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 flex items-center justify-center gap-2 bg-gradient-to-r from-blue-400 to-blue-500 hover:from-blue-500 hover:to-blue-600 text-white font-bold py-4 px-6 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 text-lg"
@@ -115,7 +115,7 @@ export default function LandingPage() {
               Telegram
             </a>
             <a
-              href="mailto:arsenijm518@gmail.com"
+              href="mailto:"
               className="flex-1 flex items-center justify-center gap-2 bg-gradient-to-r from-rose-400 to-rose-500 hover:from-rose-500 hover:to-rose-600 text-white font-bold py-4 px-6 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 text-lg"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
